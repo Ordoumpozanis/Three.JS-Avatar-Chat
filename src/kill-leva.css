@@ -1,0 +1,6 @@
+#leva__root,
+[data-leva-root] {
+  display: none !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
